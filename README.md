@@ -17,4 +17,3 @@ Software & Libraries need to be downloaded:
 •	ArduinoJSON: A library for creating and parsing JSON data, used for the system's API endpoints.
 
 IP address: http://192.168.48.226/
-
